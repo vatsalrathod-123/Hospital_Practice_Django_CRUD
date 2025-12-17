@@ -1,0 +1,11 @@
+<h2> Add patient </h2>
+
+<form method="post">
+    {% csrf_token %} {{ form.as_p }}
+    <button type="submit"> Add Patient </button>
+</form>
+
+<br>
+<br>
+
+<a href="{% url 'patient_list' %}"> Back to Patients list. </a>
